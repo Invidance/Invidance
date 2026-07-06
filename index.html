@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Invidance is the solo game studio behind Reflector, a neon light-routing puzzle game built around prisms, lasers, and clean arcade logic.">
+  <meta name="theme-color" content="#040817">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Invidance | Reflector">
+  <meta property="og:description" content="Master light paths in Reflector, a focused neon puzzle game from Invidance.">
+  <meta property="og:image" content="assets/og-reflector.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Invidance | Reflector</title>
+  <link rel="icon" type="image/svg+xml" href="assets/invidance-favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Invidance home">
+        <img class="brand__icon" src="assets/invidance-favicon.svg" alt="" width="38" height="38">
+        <span class="brand__text">Invi<span>dance</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="site-menu">
+        <li><a href="#home" data-nav-link>Home</a></li>
+        <li><a href="#games" data-nav-link>Games (Reflector)</a></li>
+        <li><a href="#reflector" data-nav-link>Reflector Game</a></li>
+        <li><a href="privacy.html">Privacy/Policy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="particle-field" data-particles aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal is-visible">
+          <p class="eyebrow">Solo game studio / light logic systems</p>
+          <h1 id="hero-title">Invidance. Game Innovation.</h1>
+          <p class="hero__copy">
+            Invidance builds precise, readable games around one strong mechanic. The current focus is
+            Reflector: a neon puzzle game about directing beams through prisms, blocks, and targets.
+          </p>
+          <div class="hero__actions" aria-label="Hero actions">
+            <a class="button button--primary" href="#reflector">Explore Reflector</a>
+            <a class="button button--ghost" href="#about">Studio Profile</a>
+          </div>
+        </div>
+
+        <aside class="signal-panel reveal is-visible" aria-label="Invidance production focus">
+          <div class="signal-panel__scanline"></div>
+          <p>Current Build</p>
+          <strong>Reflector / Browser Puzzle / Arcade Clarity</strong>
+          <span>Compact sessions, sharp feedback, and levels designed around readable light paths.</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="featured section" id="games" aria-labelledby="games-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Game</p>
+          <h2 id="games-title">REFLECTOR: MASTER THE LIGHT!</h2>
+          <p>
+            Rotate reflectors, read the grid, and route every beam into its target. Reflector is built
+            for fast restarts, clear decisions, and satisfying laser feedback.
+          </p>
+        </div>
+
+        <article class="reflector-card reveal" id="reflector" aria-labelledby="reflector-title">
+          <div class="reflector-stage" data-stage aria-label="Animated Reflector game concept banner">
+            <div class="stage-grid" aria-hidden="true"></div>
+            <div class="stage-vignette" aria-hidden="true"></div>
+
+            <div class="laser-path" aria-hidden="true">
+              <img class="laser-segment laser-segment--one" src="assets/reflector-laser.png" alt="" loading="eager">
+              <img class="laser-segment laser-segment--two" src="assets/reflector-laser.png" alt="" loading="eager">
+              <img class="laser-segment laser-segment--three" src="assets/reflector-laser.png" alt="" loading="eager">
+              <img class="laser-segment laser-segment--four" src="assets/reflector-laser.png" alt="" loading="eager">
+              <img class="laser-segment laser-segment--five" src="assets/reflector-laser.png" alt="" loading="eager">
+            </div>
+
+            <img class="stage-prism stage-prism--one" src="assets/reflector-prism.png" alt="" loading="eager">
+            <img class="stage-prism stage-prism--two" src="assets/reflector-prism.png" alt="" loading="eager">
+            <img class="stage-prism stage-prism--three" src="assets/reflector-prism.png" alt="" loading="eager">
+            <div class="laser-elbow laser-elbow--one" aria-hidden="true"></div>
+            <div class="laser-elbow laser-elbow--two" aria-hidden="true"></div>
+            <div class="laser-elbow laser-elbow--three" aria-hidden="true"></div>
+            <div class="laser-elbow laser-elbow--four" aria-hidden="true"></div>
+
+            <div class="laser-node laser-node--source" aria-hidden="true"></div>
+            <div class="laser-node laser-node--target" aria-hidden="true"></div>
+            <div class="energy-ring energy-ring--one" aria-hidden="true"></div>
+            <div class="energy-ring energy-ring--two" aria-hidden="true"></div>
+          </div>
+
+          <div class="reflector-copy">
+            <p class="eyebrow">Puzzle arcade prototype</p>
+            <h3 id="reflector-title">Reflector Game</h3>
+            <p>
+              A light-routing challenge about prisms, angles, and instant visual feedback. Built for
+              browser play, short sessions, and increasingly clever board layouts.
+            </p>
+            <ul class="feature-list" aria-label="Reflector features">
+              <li>Grid-based laser puzzles</li>
+              <li>Readable neon feedback</li>
+              <li>Fast restart arcade flow</li>
+            </ul>
+            <a class="button button--crazygames" href="https://www.crazygames.com/" target="_blank" rel="noopener noreferrer">
+              <span class="cg-logo" aria-hidden="true">CG</span>
+              Play Now on CrazyGames
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="details section" aria-labelledby="details-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Game Direction</p>
+          <h2 id="details-title">Small scope. High signal. No wasted movement.</h2>
+        </div>
+        <div class="detail-grid">
+          <article class="detail-card reveal">
+            <span class="detail-card__number">01</span>
+            <h3>Light Routing</h3>
+            <p>Every level is a circuit: read the source, rotate the reflector, and complete the path.</p>
+          </article>
+          <article class="detail-card reveal">
+            <span class="detail-card__number">02</span>
+            <h3>Neon Clarity</h3>
+            <p>High-contrast cyan and magenta feedback keeps the puzzle state visible at a glance.</p>
+          </article>
+          <article class="detail-card reveal">
+            <span class="detail-card__number">03</span>
+            <h3>Browser Ready</h3>
+            <p>Designed as a lightweight web game experience with fast loading and minimal friction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 id="about-title">A one-person studio building focused mechanics.</h2>
+        </div>
+        <div class="about__copy reveal">
+          <p>
+            Invidance is a solo studio focused on compact games with clear rules, polished feedback,
+            and strong visual identity. Each project starts with a simple question: can one mechanic
+            stay interesting after the player understands it?
+          </p>
+          <p>
+            Reflector is the current answer: a light-path puzzle game where the main interaction is
+            easy to read, quick to repeat, and deep enough to support smarter level design over time.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <p>&copy; <span data-year>2026</span> Invidance. All rights reserved.</p>
+      <div class="footer__links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#reflector">Reflector</a>
+        <a href="privacy.html">Privacy/Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Invidance icon</title>
+  <desc id="desc">A neon triangular Invidance mark in cyan and magenta.</desc>
+  <defs>
+    <linearGradient id="beam" x1="16" y1="18" x2="112" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00e5ff"/>
+      <stop offset="0.5" stop-color="#7e38ff"/>
+      <stop offset="1" stop-color="#d447ff"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="#040817"/>
+  <path d="M64 14 112 104H16L64 14Z" fill="none" stroke="url(#beam)" stroke-width="8" filter="url(#glow)"/>
+  <path d="M64 35V94" stroke="#eef8ff" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M44 94H84" stroke="#00e5ff" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+</svg>
